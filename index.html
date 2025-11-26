@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+<meta charset="UTF-8">
+<title>❤️ Pentru Nectaria ❤️</title>
+<style>
+    body {
+        background: pink;
+        font-family: Arial, sans-serif;
+        text-align: center;
+        padding-top: 80px;
+    }
+    h1 {
+        color: red;
+        font-size: 32px;
+    }
+    #heart {
+        font-size: 100px;
+        cursor: pointer;
+        animation: pulse 1.2s infinite;
+    }
+    @keyframes pulse {
+        0% { transform: scale(1); }
+        50% { transform: scale(1.2); }
+        100% { transform: scale(1); }
+    }
+    #msg {
+        margin-top: 30px;
+        font-size: 24px;
+        color: #b30000;
+        min-height: 40px;
+    }
+</style>
+</head>
+<body>
+
+<h1>❤️ Apasă inimioara, Nectaria ❤️</h1>
+<div id="heart">❤️</div>
+<div id="msg"></div>
+
+<script>
+    const mesaje = [
+        "Ești cea mai frumoasă…",
+        "Zâmbetul tău îmi face ziua mai bună.",
+        "Îți mulțumesc că ești în viața mea.",
+        "Inima mea bate pentru tine.",
+        "Mă faci fericit în fiecare zi.",
+        "Te iubesc din ce în ce mai mult."
+    ];
+
+    let index = 0;
+
+    document.getElementById("heart").onclick = () => {
+        if (index < mesaje.length) {
+            document.getElementById("msg").innerText = mesaje[index];
+            index++;
+        } else {
+            document.getElementById("msg").innerText =
+                "❤️ Mesaj final: Tu ești totul pentru mine. ❤️";
+        }
+    };
+</script>
+
+</body>
+</html>
